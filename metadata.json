@@ -1,0 +1,6 @@
+{
+  "name": "منصة التحليل الكمي | AQT",
+  "description": "منصة برمجية متخصصة في توليد قوالب كود بايثون للخوارزميات واستراتيجيات التحليل الكمي، أطر الباكتيستنغ، والاشتراكات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
